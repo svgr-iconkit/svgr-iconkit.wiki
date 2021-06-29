@@ -1,0 +1,1 @@
+Check details on https://svgr-iconkit.dev/
